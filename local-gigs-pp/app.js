@@ -47,7 +47,7 @@ const KHANS = [
   "Chamkar Mon", "Chroy Changvar", "Other",
 ];
 
-/** UI / post locales — Reed i18n-6. Missing chrome strings fall back to EN (no machine-fill). */
+/** UI / post locales — i18n-6. Missing chrome strings fall back to EN (no machine-fill). */
 const LOCALES = Object.freeze(["en", "km", "zh", "ru", "ja", "ko"]);
 const LOCALE_LABELS = Object.freeze({
   "en": { en: "English", native: "EN" },
